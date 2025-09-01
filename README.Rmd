@@ -1,0 +1,23 @@
+# ZINBSpatial
+
+## Description
+The ZINBSpatial package provides tools for fitting Zero-Inflated Negative Binomial (ZINB) models to spatial count data, accounting for spatial dependencies through a spatial weight matrix.  
+It is suitable for ecological, epidemiological, or socio-economic datasets with excess zeros and spatial structure.
+
+## Key Features
+- **Model Fitting:** Implements the `fit_zinb` function for ZINB models with spatial effects.  
+- **Spatial Dependencies:** Supports spatial weight matrices for modeling spatial autocorrelation.  
+- **Integration with Stan:** Uses `rstan` for Bayesian estimation of parameters.  
+- **Flexible Data Handling:** Works with user-provided covariates and spatial coordinates.
+
+## Dependencies
+- `rstan`
+- `spdep`
+- `devtools`
+- `roxygen2`
+
+## Installation
+```r
+install.packages(c("rstan", "spdep", "devtools", "roxygen2"))
+# Install the package from source
+devtools::install()

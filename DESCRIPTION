@@ -1,19 +1,10 @@
 Package: ZINBSpatial
-Type: Package
-Title: What the Package Does (Title Case)
+Title: Spatial Zero-Inflated Negative Binomial Modeling
 Version: 0.1.0
-Authors@R: c(
-    person(
-      "Jane", "Doe",
-      email = "jane@example.com",
-      role = c("aut", "cre")
-    )
-  )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
-License: What license is it under?
+Authors@R: person("Sepideh", "Asadi", email = "s.asadimit48@gmail.com", role = c("aut", "cre"))
+Description: The ZINBSpatial package provides tools for fitting Zero-Inflated Negative Binomial (ZINB) models to spatial count data, accounting for spatial dependencies through a spatial weight matrix. Suitable for ecological, epidemiological, or socio-economic datasets.
+Depends: R (>= 4.0)
+Imports: rstan, spdep, devtools, roxygen2
+License: MIT
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.3.2
-URL: https://github.com/sepidehasadi87/ZINBSpatial
-BugReports: https://github.com/sepidehasadi87/ZINBSpatial/issues
